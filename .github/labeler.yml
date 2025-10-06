@@ -1,0 +1,27 @@
+# Auto-label PRs based on files changed
+
+mobile:
+  - mobile/**/*
+
+docs:
+  - docs/**/*
+  - '*.md'
+  - README.md
+
+ui:
+  - mobile/lib/**/widgets/**/*
+  - mobile/lib/**/screens/**/*
+  - mobile/lib/core/theme/**/*
+
+backend:
+  - workflows/**/*
+
+ci:
+  - .github/**/*
+
+dependencies:
+  - mobile/pubspec.yaml
+  - mobile/pubspec.lock
+
+design:
+  - references/design/**/*

@@ -1,0 +1,32 @@
+name: File Guards
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+
+jobs:
+  check-files:
+    name: Check for forbidden files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check forbidden folders
+        run: |
+          chmod +x .github/scripts/check-forbidden-folders.sh
+          .github/scripts/check-forbidden-folders.sh
+
+      - name: Check file naming conventions
+        run: |
+          chmod +x .github/scripts/check-file-names.sh
+          .github/scripts/check-file-names.sh
+
+      - name: Check for secrets
+        run: |
+          chmod +x .github/scripts/check-secrets.sh
+          .github/scripts/check-secrets.sh
+        continue-on-error: true  # Warning only, doesn't fail build
