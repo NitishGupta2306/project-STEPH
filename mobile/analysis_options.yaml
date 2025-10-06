@@ -1,0 +1,33 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Error rules
+    - avoid_print
+    - avoid_empty_else
+    - avoid_relative_lib_imports
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+    - use_key_in_widget_constructors
+
+    # Style rules
+    - camel_case_types
+    - library_names
+    - file_names
+    - prefer_single_quotes
+    - prefer_relative_imports
+
+    # Best practices
+    - always_declare_return_types
+    - avoid_returning_null_for_void
+    - prefer_final_fields
+    - prefer_final_locals
+    - unnecessary_this
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    invalid_annotation_target: ignore

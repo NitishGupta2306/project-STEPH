@@ -1,0 +1,204 @@
+# ========================================
+# SECRETS - NEVER COMMIT THESE
+# ========================================
+.env
+*.env
+.env.*
+!.env.example
+
+# Credentials
+credentials.json
+*-credentials.json
+secrets/
+.secrets/
+config/secrets.*
+api-keys.txt
+tokens.txt
+
+# N8N
+workflows/credentials.json
+workflows/config.json
+
+# ========================================
+# Claude Code
+# ========================================
+.claude/
+
+# ========================================
+# Claude Code
+# ========================================
+.claude/
+
+# ========================================
+# Python
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+.env/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ========================================
+# Flutter / Dart
+# ========================================
+# General
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Mobile app specific
+# General
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# steph-mobile specific
+steph-mobile/.dart_tool/
+steph-mobile/.flutter-plugins
+steph-mobile/.flutter-plugins-dependencies
+steph-mobile/.packages
+steph-mobile/.pub-cache/
+steph-mobile/.pub/
+steph-mobile/build/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.generated/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.generated/
+ios/Runner.xcworkspace/xcuserdata/
+steph-mobile/ios/Pods/
+steph-mobile/ios/.symlinks/
+steph-mobile/ios/Flutter/
+steph-mobile/ios/.generated/
+steph-mobile/ios/Runner.xcworkspace/xcuserdata/
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+android/.externalNativeBuild
+android/app/debug
+android/app/profile
+android/app/release
+
+# Web
+mobile/web/.dart_tool/
+
+# macOS
+mobile/macos/Flutter/
+
+# ========================================
+# IDE / Editors
+# ========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# Logs
+# ========================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================================
+# Backups
+# ========================================
+*.backup
+*.bak
+*.tmp
+*~
+
+# ========================================
+# Node modules (ReactdesignReact design referencereferencesdesign reference)
+# ========================================
+node_modules/
+package-lock.json
+references/*/node_modules/
+
+# ========================================
+# Database
+# ========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================================
+# OS generated files
+# ========================================
+.directory
+.Trash-*
