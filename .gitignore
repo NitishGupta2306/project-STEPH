@@ -52,8 +52,9 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+# Python lib folders (not Flutter mobile/lib/)
+/lib/
+/lib64/
 parts/
 sdist/
 var/
